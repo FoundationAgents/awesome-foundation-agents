@@ -739,6 +739,7 @@ We maintain a curated collection of papers exploring the path towards Foundation
 ### Hierarchical Reward
 #### Hierarchical Reward
 - **Token-level Direct Preference Optimization**, 2024, [[paper](https://arxiv.org/abs/2404.11999)] [[code](https://github.com/Vance0124/Token-level-Direct-Preference-Optimization)]
+- [Ivy Tendril](https://github.com/Ivy-Interactive/Ivy-Tendril): Open-source agentic software factory with an amazing UI that handles parallel Git worktrees for you, complete with programmatic verifications and fast review loops
 
 ## Emotion
 
