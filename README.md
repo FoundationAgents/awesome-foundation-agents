@@ -203,6 +203,7 @@ We maintain a curated collection of papers exploring the path towards Foundation
 - **Leveraging Metamemory Mechanisms for Enhanced Data-Free Code Generation in LLMs**, arXiv 2025, [[paper](https://arxiv.org/abs/2501.07892)]
 
 ##### Experience Consolidation
+- **Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents**, arXiv 2026, [[paper](https://arxiv.org/abs/2612.07857)] [[code](https://github.com/yagobski/EvoPrivacy)]
 - **ExpeL: LLM Agents Are Experiential Learners**, AAAI 2024, [[paper](https://ojs.aaai.org/index.php/AAAI/article/view/29317)] [[code](https://github.com/LeapLabTHU/ExpeL)]
 - **Unified Mind Model: Reimagining Autonomous Agents in the LLM Era**, arXiv 2025, [[paper](https://arxiv.org/abs/2503.03459)]
 - **Meta‑Learning: A Survey**, PAMI 2021, [[paper](https://arxiv.org/abs/1810.03548)]
