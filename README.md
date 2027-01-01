@@ -207,6 +207,7 @@ We maintain a curated collection of papers exploring the path towards Foundation
 - **Unified Mind Model: Reimagining Autonomous Agents in the LLM Era**, arXiv 2025, [[paper](https://arxiv.org/abs/2503.03459)]
 - **Meta‑Learning: A Survey**, PAMI 2021, [[paper](https://arxiv.org/abs/1810.03548)]
 - **``My agent understands me better'': Integrating Dynamic Human‑Like Memory Recall and Consolidation in LLM‑Based Agents**, CHI 2024, [[paper](https://arxiv.org/abs/2402.02485)] [[code](https://github.com/tamoharu/Agent-Memory-CHI24)]
+- **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction**, arXiv 2026, [[paper](https://arxiv.org/abs/2611.10439)]
 
 #### Encoding
 ##### Selective Attention
@@ -918,6 +919,7 @@ We maintain a curated collection of papers exploring the path towards Foundation
 - Agent Hospital (Li et al., 2024)
 - MedAgents (Tang et al., 2024)
 - MEDCO (Wei et al., 2024)
+- PersonaEvolve (Wang et al., 2025)
 
 ### Collaborative Task Solving
 - MetaGPT (Hong et al., 2023)
